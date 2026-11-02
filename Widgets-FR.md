@@ -4,7 +4,7 @@
 
 Tostrr propose deux widgets pour l'écran d'accueil : le **widget de commande**, une copie de la carte de commande, et le **compte à rebours**, le nombre de jours avant la livraison.
 
-<p align="center"><img src="images/widgets-home-fr.png" width="420" alt="Les deux widgets sur l'écran d'accueil"></p>
+<p align="center"><img src="images/widgets-home-screen-fr.png" width="420" alt="Les deux widgets sur l'écran d'accueil"></p>
 
 <p align="center">
   <img src="images/widget-order-light.png" width="420" alt="Widget de commande, thème clair">
